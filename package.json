@@ -1,0 +1,19 @@
+{
+  "name": "amer-karim-illumination-and-lighting",
+  "version": "1.0.0",
+  "description": "The inverse square law for illuminance, the lamps a room needs, the efficacy of a lamp and what running it costs - an Arabic physics study tool",
+  "main": "lib.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "physics",
+    "light",
+    "illumination",
+    "lux",
+    "arabic",
+    "thanawiya"
+  ],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
